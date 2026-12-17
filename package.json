@@ -29,8 +29,8 @@
   "author": "WYRE Technology",
   "license": "Apache-2.0",
   "dependencies": {
-    "@modelcontextprotocol/node": "^2.1.1",
-    "@modelcontextprotocol/server": "^2.3.1"
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
@@ -53,6 +53,6 @@
     "npm@^11": "^11.21.3",
     "cross-spawn@^7": "^7.1.1",
     "hono@^4": "^4.13.16",
-    "@hono/node-server@^1": "^1.19.18"
+    "@hono/node-server": "^2.1.6"
   }
 }
